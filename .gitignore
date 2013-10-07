@@ -1,0 +1,11 @@
+Makefile
+CMakeFiles
+CMakeCache.txt
+.cproject
+*.cmake
+.project
+.settings
+*.bin
+*.so
+Doxyfile
+CodeDoc
